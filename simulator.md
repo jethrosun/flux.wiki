@@ -1,0 +1,1 @@
+[gnome instruction on automake](https://developer.gnome.org/anjuta-build-tutorial/stable/create-autotools.html.en)
